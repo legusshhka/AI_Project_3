@@ -1,0 +1,117 @@
+{
+  "model_version": "lgbm_pressure_residual_v2",
+  "target_mode": "residual_over_anchor",
+  "created_at": "2026-12-28 22:35:48",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "lightgbm_version": "4.7.0",
+  "pandas_version": "3.1.2",
+  "numpy_version": "2.5.5",
+  "train_period": [
+    "2021-01-08",
+    "2022-12-31"
+  ],
+  "val_period": [
+    "2023-01-01",
+    "2023-11-30"
+  ],
+  "feature_cols": [
+    "station_id",
+    "horizon_h",
+    "hour_of_day",
+    "day_of_week",
+    "day_of_year",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "p_in_last",
+    "p_out_last",
+    "p_diff_last",
+    "p_in_ffill_flag",
+    "p_out_ffill_flag",
+    "p_in_lag_24",
+    "p_out_lag_24",
+    "p_diff_lag_24",
+    "p_in_lag_168",
+    "p_out_lag_168",
+    "p_in_delta_24_vs_last",
+    "p_out_delta_24_vs_last",
+    "p_in_mean_6",
+    "p_in_std_6",
+    "p_out_mean_6",
+    "p_out_std_6",
+    "p_in_mean_24",
+    "p_in_std_24",
+    "p_out_mean_24",
+    "p_out_std_24",
+    "p_in_valid_ratio_24",
+    "p_out_valid_ratio_24",
+    "p_in_slope_6",
+    "p_out_slope_6"
+  ],
+  "lgbm_params": {
+    "objective": "regression_l1",
+    "metric": "mae",
+    "learning_rate": 0.02,
+    "num_leaves": 63,
+    "min_child_samples": 60,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.5,
+    "reg_lambda": 2.0,
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1
+  },
+  "targets": {
+    "p_in": {
+      "model_file": "artifacts\\lgbm_p_in.txt",
+      "best_iteration": 22,
+      "fit_seconds": 1.87,
+      "train_rows": 24750,
+      "val_rows": 11614,
+      "train_metrics": {
+        "n": 24750,
+        "mae": 2.7875,
+        "mape": 6.8305
+      },
+      "val_metrics": {
+        "n": 11614,
+        "mae": 3.3219,
+        "mape": 8.1835
+      },
+      "val_baseline_metrics": {
+        "n": 11614,
+        "mae": 3.5096,
+        "mape": 8.6272
+      }
+    },
+    "p_out": {
+      "model_file": "artifacts\\lgbm_p_out.txt",
+      "best_iteration": 117,
+      "fit_seconds": 2.48,
+      "train_rows": 24754,
+      "val_rows": 11614,
+      "train_metrics": {
+        "n": 24754,
+        "mae": 1.44,
+        "mape": 3.2741
+      },
+      "val_metrics": {
+        "n": 11614,
+        "mae": 2.3575,
+        "mape": 5.2503
+      },
+      "val_baseline_metrics": {
+        "n": 11614,
+        "mae": 2.7993,
+        "mape": 6.2791
+      }
+    }
+  },
+  "total_seconds": 79.33
+}

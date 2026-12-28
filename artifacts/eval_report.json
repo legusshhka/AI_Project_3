@@ -1,0 +1,657 @@
+{
+  "period": "2023-12-01..2023-12-31",
+  "forecast_rows": 1152,
+  "total_pressure_forecasts": 2304,
+  "blocked_dates": [
+    {
+      "date": "2023-12-01",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-11-30 23:00:00 (last_in=2023-11-12 23:00:00, last_out=2023-11-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-11-30 23:00:00 (last_in=2023-11-12 23:00:00, last_out=2023-11-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-11-30 23:00:00 (last_in=2023-11-12 23:00:00, last_out=2023-11-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-11-30 23:00:00 (last_in=2023-11-12 23:00:00, last_out=2023-11-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-14",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-13 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-13 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-13 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-13 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-15",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-14 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-14 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-14 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-14 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-16",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-15 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-15 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-15 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-15 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-17",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-16 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-16 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-16 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-16 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-18",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-17 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-17 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-17 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-17 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-19",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-18 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-18 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-18 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-18 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-20",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-19 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-19 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-19 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-19 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-21",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-20 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-20 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-20 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-20 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-22",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-21 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-21 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-21 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-21 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-23",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-22 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-22 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-22 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-22 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-24",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-23 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-23 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-23 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-23 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-25",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-24 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-24 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-24 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-24 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-26",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-25 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-25 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-25 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-25 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-27",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-26 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-26 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-26 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-26 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-28",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-27 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-27 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-27 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-27 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-29",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-28 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-28 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-28 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-28 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-30",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-29 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-29 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-29 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-29 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    },
+    {
+      "date": "2023-12-31",
+      "warnings": [
+        "КС-15: устаревшие данные к 2023-12-30 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-16: устаревшие данные к 2023-12-30 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-17: устаревшие данные к 2023-12-30 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)",
+        "КС-19: устаревшие данные к 2023-12-30 23:00:00 (last_in=2023-12-12 23:00:00, last_out=2023-12-12 23:00:00, порог 3 ч)"
+      ]
+    }
+  ],
+  "leakage_truncation_check": {
+    "test_date": "2023-11-13",
+    "max_abs_diff_p_in": 0.0,
+    "max_abs_diff_p_out": 0.0,
+    "passed_le_0_001": true
+  },
+  "stale_history_block_check": {
+    "test_date": "2023-11-13",
+    "status": "blocked",
+    "warnings": [
+      "КС-15: устаревшие данные к 2023-11-12 23:00:00 (last_in=2023-11-12 20:00:00, last_out=2023-11-12 20:00:00, порог 3 ч)"
+    ],
+    "ks15_flagged": true,
+    "passed": true
+  },
+  "monthly_metrics": {
+    "КС-15_p_in": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.3885,
+        "mape": 5.9034
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.7101,
+        "mape": 6.6335
+      },
+      "interval_coverage_q90": 0.9886,
+      "passed_le_3pct": false
+    },
+    "КС-15_p_out": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 1.9877,
+        "mape": 4.7348
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.1555,
+        "mape": 5.0663
+      },
+      "interval_coverage_q90": 0.9242,
+      "passed_le_3pct": false
+    },
+    "КС-16_p_in": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.68,
+        "mape": 6.8298
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 3.3273,
+        "mape": 8.503
+      },
+      "interval_coverage_q90": 0.9053,
+      "passed_le_3pct": false
+    },
+    "КС-16_p_out": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.9422,
+        "mape": 7.0063
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.9542,
+        "mape": 6.8928
+      },
+      "interval_coverage_q90": 0.822,
+      "passed_le_3pct": false
+    },
+    "КС-17_p_in": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 3.7061,
+        "mape": 8.1249
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 3.7663,
+        "mape": 8.3702
+      },
+      "interval_coverage_q90": 0.8674,
+      "passed_le_3pct": false
+    },
+    "КС-17_p_out": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.1995,
+        "mape": 5.0652
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.8277,
+        "mape": 6.5883
+      },
+      "interval_coverage_q90": 0.9848,
+      "passed_le_3pct": false
+    },
+    "КС-19_p_in": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.8675,
+        "mape": 7.9896
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.7102,
+        "mape": 7.488
+      },
+      "interval_coverage_q90": 0.9924,
+      "passed_le_3pct": false
+    },
+    "КС-19_p_out": {
+      "model": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 2.9402,
+        "mape": 6.0931
+      },
+      "baseline_prev_day": {
+        "valid_hours": 264,
+        "missing_or_zero_hours": 24,
+        "mae": 3.2659,
+        "mape": 6.8525
+      },
+      "interval_coverage_q90": 0.8258,
+      "passed_le_3pct": false
+    }
+  },
+  "daily_count": 96,
+  "daily_exceedances_count": 54,
+  "daily_exceedances": [
+    {
+      "date": "2023-12-02",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": 5.8176,
+      "model_mae": 1.9876,
+      "baseline_mape": 1.6955,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-04",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": 8.8434,
+      "model_mae": 3.5482,
+      "baseline_mape": 13.3189,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-05",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": 9.2063,
+      "model_mae": 4.0578,
+      "baseline_mape": 9.0179,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-08",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": 9.341,
+      "model_mae": 3.6167,
+      "baseline_mape": 11.6621,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-10",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": 13.6435,
+      "model_mae": 5.9851,
+      "baseline_mape": 13.1711,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-12",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": 6.2987,
+      "model_mae": 2.4243,
+      "baseline_mape": 8.2002,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-13",
+      "station": "КС-15",
+      "series": "p_in",
+      "model_mape": null,
+      "model_mae": null,
+      "baseline_mape": null,
+      "valid_hours": 0,
+      "missing_or_zero_hours": 24,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-04",
+      "station": "КС-15",
+      "series": "p_out",
+      "model_mape": 5.4931,
+      "model_mae": 2.5531,
+      "baseline_mape": 5.9694,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-08",
+      "station": "КС-15",
+      "series": "p_out",
+      "model_mape": 8.0971,
+      "model_mae": 3.1341,
+      "baseline_mape": 11.6621,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-09",
+      "station": "КС-15",
+      "series": "p_out",
+      "model_mape": 10.5398,
+      "model_mae": 3.98,
+      "baseline_mape": 2.9065,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-10",
+      "station": "КС-15",
+      "series": "p_out",
+      "model_mape": 9.8875,
+      "model_mae": 4.3382,
+      "baseline_mape": 13.1711,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-13",
+      "station": "КС-15",
+      "series": "p_out",
+      "model_mape": null,
+      "model_mae": null,
+      "baseline_mape": null,
+      "valid_hours": 0,
+      "missing_or_zero_hours": 24,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-04",
+      "station": "КС-16",
+      "series": "p_in",
+      "model_mape": 11.6803,
+      "model_mae": 5.3636,
+      "baseline_mape": 10.7886,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-08",
+      "station": "КС-16",
+      "series": "p_in",
+      "model_mape": 23.576,
+      "model_mae": 7.8132,
+      "baseline_mape": 26.8683,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-09",
+      "station": "КС-16",
+      "series": "p_in",
+      "model_mape": 7.1975,
+      "model_mae": 2.7305,
+      "baseline_mape": 11.8587,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-10",
+      "station": "КС-16",
+      "series": "p_in",
+      "model_mape": 10.6746,
+      "model_mae": 4.5514,
+      "baseline_mape": 11.6299,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-13",
+      "station": "КС-16",
+      "series": "p_in",
+      "model_mape": null,
+      "model_mae": null,
+      "baseline_mape": null,
+      "valid_hours": 0,
+      "missing_or_zero_hours": 24,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-02",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 8.2525,
+      "model_mae": 3.4298,
+      "baseline_mape": 10.2257,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-03",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 15.7802,
+      "model_mae": 6.4624,
+      "baseline_mape": 1.4871,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-06",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 12.7185,
+      "model_mae": 5.1849,
+      "baseline_mape": 5.3568,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-07",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 7.3318,
+      "model_mae": 3.0818,
+      "baseline_mape": 3.0111,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-09",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 6.8816,
+      "model_mae": 2.568,
+      "baseline_mape": 8.8064,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-10",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 6.9166,
+      "model_mae": 2.9508,
+      "baseline_mape": 11.6299,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-12",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": 8.6877,
+      "model_mae": 4.1183,
+      "baseline_mape": 12.3439,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-13",
+      "station": "КС-16",
+      "series": "p_out",
+      "model_mape": null,
+      "model_mae": null,
+      "baseline_mape": null,
+      "valid_hours": 0,
+      "missing_or_zero_hours": 24,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-04",
+      "station": "КС-17",
+      "series": "p_in",
+      "model_mape": 24.7725,
+      "model_mae": 13.1095,
+      "baseline_mape": 22.5418,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-05",
+      "station": "КС-17",
+      "series": "p_in",
+      "model_mape": 8.3088,
+      "model_mae": 3.9441,
+      "baseline_mape": 8.563,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-06",
+      "station": "КС-17",
+      "series": "p_in",
+      "model_mape": 18.0059,
+      "model_mae": 7.4072,
+      "baseline_mape": 20.7552,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-07",
+      "station": "КС-17",
+      "series": "p_in",
+      "model_mape": 6.2008,
+      "model_mae": 2.6419,
+      "baseline_mape": 3.4708,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    },
+    {
+      "date": "2023-12-08",
+      "station": "КС-17",
+      "series": "p_in",
+      "model_mape": 6.5253,
+      "model_mae": 2.543,
+      "baseline_mape": 9.2024,
+      "valid_hours": 24,
+      "missing_or_zero_hours": 0,
+      "passed_le_5pct": false
+    }
+  ]
+}

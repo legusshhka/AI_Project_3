@@ -1,0 +1,127 @@
+{
+  "p_in": {
+    "file": "data\\Автоплан давление\\P_in_Plan_Fact.csv",
+    "raw_rows": 157610,
+    "parsed_rows": 62179,
+    "unique_keys": 62179,
+    "duplicate_keys": 0,
+    "conflict_keys_set_to_nan": 0,
+    "zero_values": 574,
+    "missing_values": 0
+  },
+  "p_out": {
+    "file": "data\\Автоплан давление\\P_out_Plan_Fact.csv",
+    "raw_rows": 157618,
+    "parsed_rows": 62183,
+    "unique_keys": 62183,
+    "duplicate_keys": 0,
+    "conflict_keys_set_to_nan": 0,
+    "zero_values": 574,
+    "missing_values": 0
+  },
+  "telemetry": {
+    "КС-15": {
+      "file": "data\\КС-15P_in_out.csv",
+      "expected_object_id": 2010,
+      "rows": 5183,
+      "duplicate_ts_merged": 0,
+      "ts_min": "2021-01-01 02:00:00",
+      "ts_max": "2023-12-12 22:00:00"
+    },
+    "КС-16": {
+      "file": "data\\КС-16P_in_out.csv",
+      "expected_object_id": 6010,
+      "rows": 5183,
+      "duplicate_ts_merged": 0,
+      "ts_min": "2021-01-01 02:00:00",
+      "ts_max": "2023-12-12 22:00:00"
+    },
+    "КС-17": {
+      "file": "data\\КС-17P_in_out.csv",
+      "expected_object_id": 7010,
+      "rows": 5183,
+      "duplicate_ts_merged": 0,
+      "ts_min": "2021-01-01 02:00:00",
+      "ts_max": "2023-12-12 22:00:00"
+    },
+    "КС-19": {
+      "file": "data\\КС-19P_in_out.csv",
+      "expected_object_id": 9010,
+      "rows": 5182,
+      "duplicate_ts_merged": 0,
+      "ts_min": "2021-01-01 02:00:00",
+      "ts_max": "2023-12-12 22:00:00"
+    }
+  },
+  "verification_2021_2022": {
+    "passed": true,
+    "mapping": {
+      "КС-15": {
+        "object_id": 1
+      },
+      "КС-16": {
+        "object_id": 2
+      },
+      "КС-17": {
+        "object_id": 3
+      },
+      "КС-19": {
+        "object_id": 4
+      }
+    },
+    "details": [
+      {
+        "station": "КС-15",
+        "expected_object_id": 1,
+        "best_in_object_id": 1,
+        "in_exact": 3311,
+        "in_common": 3453,
+        "in_ratio": 0.9589,
+        "best_out_object_id": 1,
+        "out_exact": 3318,
+        "out_common": 3453,
+        "out_ratio": 0.9609,
+        "passed": true
+      },
+      {
+        "station": "КС-16",
+        "expected_object_id": 2,
+        "best_in_object_id": 2,
+        "in_exact": 3313,
+        "in_common": 3454,
+        "in_ratio": 0.9592,
+        "best_out_object_id": 2,
+        "out_exact": 3317,
+        "out_common": 3454,
+        "out_ratio": 0.9603,
+        "passed": true
+      },
+      {
+        "station": "КС-17",
+        "expected_object_id": 3,
+        "best_in_object_id": 3,
+        "in_exact": 3298,
+        "in_common": 3452,
+        "in_ratio": 0.9554,
+        "best_out_object_id": 3,
+        "out_exact": 3303,
+        "out_common": 3453,
+        "out_ratio": 0.9566,
+        "passed": true
+      },
+      {
+        "station": "КС-19",
+        "expected_object_id": 4,
+        "best_in_object_id": 4,
+        "in_exact": 3304,
+        "in_common": 3451,
+        "in_ratio": 0.9574,
+        "best_out_object_id": 4,
+        "out_exact": 3311,
+        "out_common": 3452,
+        "out_ratio": 0.9592,
+        "passed": true
+      }
+    ]
+  }
+}
